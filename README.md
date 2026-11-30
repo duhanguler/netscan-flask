@@ -1,40 +1,33 @@
-# 🔍 NetScan Dashboard
+# NetScan Dashboard
 
-![Python](https://img.shields.io/badge/Python-3.7%2B-blue.svg)
-![Flask](https://img.shields.io/badge/Flask-2.0+-orange.svg)
-![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)
+[![Python](https://img.shields.io/badge/Python-3.7%2B-18181b?style=flat-square)](https://www.python.org/)
+[![Flask](https://img.shields.io/badge/Flask-2.0%2B-18181b?style=flat-square)](https://flask.palletsprojects.com/)
+[![License: MIT](https://img.shields.io/badge/License-MIT-18181b?style=flat-square)](LICENSE)
 
-NetScan Dashboard, yerel ağınızı tarayarak cihazları, açık portları ve servis bilgilerini listeleyen, modern görselleştirmelerle desteklenen bir **Flask** uygulamasıdır. 👨‍💻  
-Kullanımı kolay arayüzü ile teknik ve teknik olmayan kullanıcılar için idealdir.
+Yerel ağdaki cihazları, açık portları ve servis bilgilerini Nmap üzerinden tarayıp web arayüzünde listeleyen Flask uygulaması.
 
----
+## Özellikler
 
-## 🚀 Özellikler
+- IP ve port aralığına göre Nmap taraması
+- Cihaz hostname/IP ve açık port listesi
+- Plotly ile port dağılım grafiği
+- Tarama sonuçlarını CSV olarak dışa aktarma
+- Bootstrap 4 arayüzü
 
-- 🔎 IP ve port aralığına göre ağ taraması
-- 🖥️ Cihaz hostname/IP bilgisi ve açık portlar listesi
-- 📊 Plotly ile port sayısı grafiği
-- 📄 Sonuçları CSV olarak indirme
-- 💡 Bootstrap 4 ile şık ve duyarlı arayüz
-
----
-
-## ⚙️ Kurulum
-
-### Gereksinimler
+## Gereksinimler
 
 - Python 3.7+
-- Nmap (sistemde kurulu ve PATH’e ekli olmalı)
+- Nmap (sistemde kurulu ve `PATH` üzerinde erişilebilir olmalı)
 
-### Adımlar
+## Kurulum
 
 ```bash
-# 1. Repo'yu klonla
-git clone https://github.com/kullanici_adiniz/netscan-flask-bootstrap.git
-cd netscan-flask-bootstrap
-
-# 2. Gerekli paketleri kur
+git clone https://github.com/duhanguler/netscan-flask.git
+cd netscan-flask
 pip install -r requirements.txt
-
-# 3. Flask uygulamasını başlat
 python app.py
+```
+
+## Lisans
+
+[MIT](LICENSE)
